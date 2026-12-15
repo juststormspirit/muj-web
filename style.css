@@ -1,0 +1,49 @@
+body {
+    margin: auto;
+    font-family: 'Consolas', sans-serif;
+    background-color: beige;
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 36px;
+    text-align: center;
+
+}
+
+nav {
+    background-color: rgb(214, 200, 200);
+    text-align: center;
+}
+
+nav a {
+    color: gray;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+article {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    background-color: rgb(214, 200, 200);
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+.hlavicka {
+    text-align: center;
+}
+
+.hlavicka-obrazek {
+    width: 75px;
+    height: 75px;
+    display: block;
+    margin-inline: auto;
+    margin-bottom: 16px;
+}
