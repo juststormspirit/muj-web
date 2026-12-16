@@ -1,10 +1,18 @@
+.layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
 body {
     margin: auto;
     font-family: 'Consolas', sans-serif;
-    background-color: beige;
+    background-color: #101827;
     font-size: 18px;
+    color: #F1F5F9;
 }
-
+#greeting{
+    color:#2563EB;
+}
 h1 {
     font-size: 36px;
     text-align: center;
@@ -12,7 +20,7 @@ h1 {
 }
 
 nav {
-    background-color: rgb(214, 200, 200);
+    background-color: #192D52;
     text-align: center;
 }
 
@@ -26,9 +34,19 @@ article {
     text-align: center;
 }
 
+aside{
+    flex:1;
+    padding: 1rem;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #1e345c;
+    min-height:70vh;
+    min-width: 30vh;
+}
+
 footer {
     text-align: center;
-    background-color: rgb(214, 200, 200);
+    background-color: #1e4fb9;
     font-size: 14px;
     position: fixed;
     bottom: 0;
