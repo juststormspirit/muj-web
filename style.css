@@ -33,6 +33,9 @@ nav a {
 article {
     text-align: center;
 }
+h2{
+    text-align: center;
+}
 
 aside{
     flex:1;
@@ -40,7 +43,7 @@ aside{
     padding: 15px;
     border-radius: 10px;
     background-color: #1e345c;
-    min-height:70vh;
+    min-height: 100vh;
     min-width: 30vh;
 }
 
@@ -61,6 +64,35 @@ footer {
 .hlavicka-obrazek {
     width: 75px;
     height: 75px;
+    display: block;
+    margin-inline: auto;
+    margin-bottom: 16px;
+}
+
+.question{
+    text-align: left;
+}
+
+ul{
+    font-size: larger;
+}
+
+#benefits p{
+    font-size: larger;
+}
+
+main{
+    margin-left: 10px;
+}
+
+table{
+    text-align: left;
+    border-spacing: 7px;
+}
+
+#school{
+    width: 600px;
+    height: auto;
     display: block;
     margin-inline: auto;
     margin-bottom: 16px;
